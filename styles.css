@@ -1,0 +1,56 @@
+main {
+  font-family: "Segoe UI", "Roboto", "Helvetica Neue", Arial, sans-serif;
+  text-align: center;
+  padding: 15px;
+  background-color: #eee;
+}
+
+main > h1 {
+  font-weight: normal;
+  font-size: 40px;
+}
+
+main > figure {
+  background-color: #ffffff;
+}
+
+main > figure > figcaption {
+  padding: 15px;
+}
+
+#image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+main > figure > div {
+  display: flex;
+  justify-content: center;
+}
+
+main > ul {
+  margin-top: 50px;
+}
+
+main > ul {
+  max-width: 550px;
+  margin: 50px auto 50px 680px;
+  text-align: left;
+}
+
+main > ul > li {
+  max-width: 550px;
+  margin: 20px auto 0 -65px;
+  text-align: left;
+}
+
+main > h3 {
+  font-weight: normal;
+  margin-top: 50px;
+  font-size: 20px;
+}
+
+main > h4 {
+  font-weight: normal;
+}
